@@ -6,6 +6,7 @@ This repository is a shared project workspace for planning and documenting the w
 
 ## Explore the workspace
 
+- [Project Background](Project%20Background/About%20Cavinova.md): the central project reference for team members and AI assistants.
 - [Business Plan](Business%20Plan/README.md): planning the business and its commercialization.
 - [Financial Model](Financial%20Model/README.md): projections and the assumptions that support them.
 - [Research and Evidence](Research%20and%20Evidence/README.md): research, references and market information.
